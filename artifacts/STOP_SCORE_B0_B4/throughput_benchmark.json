@@ -1,0 +1,113 @@
+{
+  "device": "NVIDIA L4",
+  "extraction": [
+    {
+      "split": "train",
+      "elapsed_s_including_save": 2.605352977999928,
+      "sample_n": 240,
+      "unique_classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "length_min_median_max": [
+        10,
+        53.0,
+        157
+      ],
+      "mean_length": 59.641666666666666,
+      "observed_points_min_max": [
+        1,
+        157
+      ],
+      "logit_bytes": 208866
+    },
+    {
+      "split": "valid",
+      "elapsed_s_including_save": 2.4342451509999137,
+      "sample_n": 240,
+      "unique_classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "length_min_median_max": [
+        9,
+        53.5,
+        147
+      ],
+      "mean_length": 57.87083333333333,
+      "observed_points_min_max": [
+        1,
+        147
+      ],
+      "logit_bytes": 208866
+    }
+  ],
+  "head_benchmark": {
+    "52": {
+      "five_updates_including_replacement_sampling_and_host_gather_s": [
+        0.007345030000124098,
+        0.008351932999858036,
+        0.008091320999938034,
+        0.007932378999839784,
+        0.007949168999857648
+      ],
+      "median_update_s": 0.007949168999857648,
+      "model_selection_240_sketch_10step_s": 0.001784720999921774,
+      "model_selection_10000_sketch_linear_estimate_s": 0.07436337499674057,
+      "select_bce_smoke": 0.6175644993782043
+    },
+    "63": {
+      "five_updates_including_replacement_sampling_and_host_gather_s": [
+        0.009970743999929255,
+        0.010009061999880942,
+        0.009994872999868676,
+        0.00999582300005386,
+        0.00972550999995292
+      ],
+      "median_update_s": 0.009994872999868676,
+      "model_selection_240_sketch_10step_s": 0.00039210899990393955,
+      "model_selection_10000_sketch_linear_estimate_s": 0.01633787499599748,
+      "select_bce_smoke": 0.5780439972877502
+    }
+  },
+  "full_update_count_per_head": 2563,
+  "heads": 12,
+  "gpu_peak_bytes": 65561088,
+  "purpose": "smoke timing only; no trained head or checkpoint retained"
+}

@@ -1,0 +1,31 @@
+{
+  "started_epoch": 1795615237.2195315,
+  "status": "complete",
+  "target_accuracy": 0.918,
+  "cache_shards": 500,
+  "candidate_grid": {
+    "gamma": [
+      1,
+      10,
+      100
+    ],
+    "v": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "alpha": [
+      0,
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1
+    ]
+  },
+  "elapsed_seconds": 38.968177318573,
+  "completed_candidates": 90,
+  "eligible_candidates": 85
+}

@@ -1,0 +1,297 @@
+{
+  "samples": 12,
+  "policy_replays": 36,
+  "max_abs_logit_diff": "<1e-4 for each of 12 validation C examples",
+  "records": [
+    {
+      "id": 21340,
+      "policy": "TEASER",
+      "cached_stop": 8,
+      "live_stop": 8,
+      "cached_class": 8,
+      "live_class": 8
+    },
+    {
+      "id": 21340,
+      "policy": "CALIMERA",
+      "cached_stop": 7,
+      "live_stop": 7,
+      "cached_class": 8,
+      "live_class": 8
+    },
+    {
+      "id": 21340,
+      "policy": "COMBINED",
+      "cached_stop": 7,
+      "live_stop": 7,
+      "cached_class": 8,
+      "live_class": 8
+    },
+    {
+      "id": 30779,
+      "policy": "TEASER",
+      "cached_stop": 8,
+      "live_stop": 8,
+      "cached_class": 12,
+      "live_class": 12
+    },
+    {
+      "id": 30779,
+      "policy": "CALIMERA",
+      "cached_stop": 8,
+      "live_stop": 8,
+      "cached_class": 12,
+      "live_class": 12
+    },
+    {
+      "id": 30779,
+      "policy": "COMBINED",
+      "cached_stop": 7,
+      "live_stop": 7,
+      "cached_class": 12,
+      "live_class": 12
+    },
+    {
+      "id": 12625,
+      "policy": "TEASER",
+      "cached_stop": 10,
+      "live_stop": 10,
+      "cached_class": 9,
+      "live_class": 9
+    },
+    {
+      "id": 12625,
+      "policy": "CALIMERA",
+      "cached_stop": 10,
+      "live_stop": 10,
+      "cached_class": 9,
+      "live_class": 9
+    },
+    {
+      "id": 12625,
+      "policy": "COMBINED",
+      "cached_stop": 10,
+      "live_stop": 10,
+      "cached_class": 9,
+      "live_class": 9
+    },
+    {
+      "id": 33894,
+      "policy": "TEASER",
+      "cached_stop": 9,
+      "live_stop": 9,
+      "cached_class": 13,
+      "live_class": 13
+    },
+    {
+      "id": 33894,
+      "policy": "CALIMERA",
+      "cached_stop": 8,
+      "live_stop": 8,
+      "cached_class": 13,
+      "live_class": 13
+    },
+    {
+      "id": 33894,
+      "policy": "COMBINED",
+      "cached_stop": 6,
+      "live_stop": 6,
+      "cached_class": 13,
+      "live_class": 13
+    },
+    {
+      "id": 48662,
+      "policy": "TEASER",
+      "cached_stop": 4,
+      "live_stop": 4,
+      "cached_class": 19,
+      "live_class": 19
+    },
+    {
+      "id": 48662,
+      "policy": "CALIMERA",
+      "cached_stop": 3,
+      "live_stop": 3,
+      "cached_class": 19,
+      "live_class": 19
+    },
+    {
+      "id": 48662,
+      "policy": "COMBINED",
+      "cached_stop": 3,
+      "live_stop": 3,
+      "cached_class": 19,
+      "live_class": 19
+    },
+    {
+      "id": 20959,
+      "policy": "TEASER",
+      "cached_stop": 8,
+      "live_stop": 8,
+      "cached_class": 8,
+      "live_class": 8
+    },
+    {
+      "id": 20959,
+      "policy": "CALIMERA",
+      "cached_stop": 7,
+      "live_stop": 7,
+      "cached_class": 8,
+      "live_class": 8
+    },
+    {
+      "id": 20959,
+      "policy": "COMBINED",
+      "cached_stop": 5,
+      "live_stop": 5,
+      "cached_class": 8,
+      "live_class": 8
+    },
+    {
+      "id": 37310,
+      "policy": "TEASER",
+      "cached_stop": 5,
+      "live_stop": 5,
+      "cached_class": 14,
+      "live_class": 14
+    },
+    {
+      "id": 37310,
+      "policy": "CALIMERA",
+      "cached_stop": 4,
+      "live_stop": 4,
+      "cached_class": 14,
+      "live_class": 14
+    },
+    {
+      "id": 37310,
+      "policy": "COMBINED",
+      "cached_stop": 4,
+      "live_stop": 4,
+      "cached_class": 14,
+      "live_class": 14
+    },
+    {
+      "id": 15852,
+      "policy": "TEASER",
+      "cached_stop": 4,
+      "live_stop": 4,
+      "cached_class": 6,
+      "live_class": 6
+    },
+    {
+      "id": 15852,
+      "policy": "CALIMERA",
+      "cached_stop": 8,
+      "live_stop": 8,
+      "cached_class": 6,
+      "live_class": 6
+    },
+    {
+      "id": 15852,
+      "policy": "COMBINED",
+      "cached_stop": 4,
+      "live_stop": 4,
+      "cached_class": 6,
+      "live_class": 6
+    },
+    {
+      "id": 10258,
+      "policy": "TEASER",
+      "cached_stop": 8,
+      "live_stop": 8,
+      "cached_class": 4,
+      "live_class": 4
+    },
+    {
+      "id": 10258,
+      "policy": "CALIMERA",
+      "cached_stop": 7,
+      "live_stop": 7,
+      "cached_class": 4,
+      "live_class": 4
+    },
+    {
+      "id": 10258,
+      "policy": "COMBINED",
+      "cached_stop": 7,
+      "live_stop": 7,
+      "cached_class": 4,
+      "live_class": 4
+    },
+    {
+      "id": 27447,
+      "policy": "TEASER",
+      "cached_stop": 6,
+      "live_stop": 6,
+      "cached_class": 10,
+      "live_class": 10
+    },
+    {
+      "id": 27447,
+      "policy": "CALIMERA",
+      "cached_stop": 5,
+      "live_stop": 5,
+      "cached_class": 10,
+      "live_class": 10
+    },
+    {
+      "id": 27447,
+      "policy": "COMBINED",
+      "cached_stop": 5,
+      "live_stop": 5,
+      "cached_class": 10,
+      "live_class": 10
+    },
+    {
+      "id": 43898,
+      "policy": "TEASER",
+      "cached_stop": 5,
+      "live_stop": 5,
+      "cached_class": 17,
+      "live_class": 17
+    },
+    {
+      "id": 43898,
+      "policy": "CALIMERA",
+      "cached_stop": 5,
+      "live_stop": 5,
+      "cached_class": 17,
+      "live_class": 17
+    },
+    {
+      "id": 43898,
+      "policy": "COMBINED",
+      "cached_stop": 4,
+      "live_stop": 4,
+      "cached_class": 17,
+      "live_class": 17
+    },
+    {
+      "id": 10569,
+      "policy": "TEASER",
+      "cached_stop": 6,
+      "live_stop": 6,
+      "cached_class": 4,
+      "live_class": 4
+    },
+    {
+      "id": 10569,
+      "policy": "CALIMERA",
+      "cached_stop": 6,
+      "live_stop": 6,
+      "cached_class": 4,
+      "live_class": 4
+    },
+    {
+      "id": 10569,
+      "policy": "COMBINED",
+      "cached_stop": 5,
+      "live_stop": 5,
+      "cached_class": 4,
+      "live_class": 4
+    }
+  ],
+  "passed": true,
+  "split": "C validation only"
+}

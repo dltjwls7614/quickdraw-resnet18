@@ -1,0 +1,569 @@
+{
+  "classes": [
+    "cat",
+    "dog",
+    "rabbit",
+    "elephant",
+    "fish",
+    "car",
+    "bus",
+    "bicycle",
+    "airplane",
+    "train",
+    "chair",
+    "table",
+    "clock",
+    "cup",
+    "umbrella",
+    "tree",
+    "flower",
+    "mushroom",
+    "cloud",
+    "mountain"
+  ],
+  "source": "https://storage.googleapis.com/quickdraw_dataset/sketchrnn",
+  "official_splits": true,
+  "truncation": false,
+  "files": {
+    "cat": {
+      "sha256": "b623cbce910eb6007261ee018a9ffde902a7ce5f2e060ac9e916d14bc5e5b614",
+      "label": 0,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 37,
+          "max_length": 129,
+          "total_points": 4859027,
+          "mean_length": 69.41467142857142
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 37,
+          "max_length": 129,
+          "total_points": 173480,
+          "mean_length": 69.392
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 37,
+          "max_length": 129,
+          "total_points": 173181,
+          "mean_length": 69.2724
+        }
+      }
+    },
+    "dog": {
+      "sha256": "ee9b1ffad4df521f206f606ea72aff30d427a13b7014f2a37d76904648d4f190",
+      "label": 1,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 40,
+          "max_length": 133,
+          "total_points": 5266362,
+          "mean_length": 75.23374285714286
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 40,
+          "max_length": 133,
+          "total_points": 190658,
+          "mean_length": 76.2632
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 40,
+          "max_length": 133,
+          "total_points": 187511,
+          "mean_length": 75.0044
+        }
+      }
+    },
+    "rabbit": {
+      "sha256": "2de7d0b4d9eedc8cbdaaf6b024e5c016c1158ed9803f2b599a71a7b44aeccca8",
+      "label": 2,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 42,
+          "max_length": 131,
+          "total_points": 5269734,
+          "mean_length": 75.28191428571428
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 42,
+          "max_length": 131,
+          "total_points": 188654,
+          "mean_length": 75.4616
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 42,
+          "max_length": 131,
+          "total_points": 186752,
+          "mean_length": 74.7008
+        }
+      }
+    },
+    "elephant": {
+      "sha256": "b09daded6872828a0a39e5a82c87cc3e74ab47235a19d16274e55b52f27804d1",
+      "label": 3,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 45,
+          "max_length": 146,
+          "total_points": 5874887,
+          "mean_length": 83.92695714285715
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 45,
+          "max_length": 146,
+          "total_points": 208684,
+          "mean_length": 83.4736
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 45,
+          "max_length": 146,
+          "total_points": 208672,
+          "mean_length": 83.4688
+        }
+      }
+    },
+    "fish": {
+      "sha256": "4c044b149885e4c92a5e2838ba310b9eb0b670902de4f389ac8ab67f4ac0fb9c",
+      "label": 4,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 19,
+          "max_length": 75,
+          "total_points": 2595599,
+          "mean_length": 37.07998571428571
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 19,
+          "max_length": 75,
+          "total_points": 92219,
+          "mean_length": 36.8876
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 19,
+          "max_length": 75,
+          "total_points": 92523,
+          "mean_length": 37.0092
+        }
+      }
+    },
+    "car": {
+      "sha256": "26750ae1c2d3064fcfd74568adebb98ed4958ea2e6a02c330d6d9e65978d96b5",
+      "label": 5,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 39,
+          "max_length": 123,
+          "total_points": 4885525,
+          "mean_length": 69.79321428571428
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 39,
+          "max_length": 123,
+          "total_points": 174241,
+          "mean_length": 69.6964
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 39,
+          "max_length": 123,
+          "total_points": 175399,
+          "mean_length": 70.1596
+        }
+      }
+    },
+    "bus": {
+      "sha256": "5476f4fd68aa73442a76b889e6ca2cbd18c76a8d86b6076b1a1484d9f5e7e2cd",
+      "label": 6,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 47,
+          "max_length": 147,
+          "total_points": 5978059,
+          "mean_length": 85.40084285714286
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 47,
+          "max_length": 147,
+          "total_points": 213194,
+          "mean_length": 85.2776
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 47,
+          "max_length": 147,
+          "total_points": 210881,
+          "mean_length": 84.3524
+        }
+      }
+    },
+    "bicycle": {
+      "sha256": "31b439b8b0a78eb7b26153bb883032d1365c9e865269226fa0d19abbb57bcd05",
+      "label": 7,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 40,
+          "max_length": 116,
+          "total_points": 4765845,
+          "mean_length": 68.0835
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 40,
+          "max_length": 116,
+          "total_points": 170330,
+          "mean_length": 68.132
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 40,
+          "max_length": 116,
+          "total_points": 171713,
+          "mean_length": 68.6852
+        }
+      }
+    },
+    "airplane": {
+      "sha256": "dbcf34d0dbeb474b8ed098aff6211b0a7a2c85fe5d866b55c9e7d440e106e24f",
+      "label": 8,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 29,
+          "max_length": 99,
+          "total_points": 3692959,
+          "mean_length": 52.75655714285714
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 29,
+          "max_length": 99,
+          "total_points": 131054,
+          "mean_length": 52.4216
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 29,
+          "max_length": 99,
+          "total_points": 131340,
+          "mean_length": 52.536
+        }
+      }
+    },
+    "train": {
+      "sha256": "4389cc3af2ef1322e1f4d9c6971f447f4994a14c9ae86410d3bbfef1c8b21c7c",
+      "label": 9,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 48,
+          "max_length": 184,
+          "total_points": 7208085,
+          "mean_length": 102.97264285714286
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 48,
+          "max_length": 184,
+          "total_points": 256214,
+          "mean_length": 102.4856
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 48,
+          "max_length": 184,
+          "total_points": 258125,
+          "mean_length": 103.25
+        }
+      }
+    },
+    "chair": {
+      "sha256": "493a1f19771c63b8519b1472e1ff630d54fa40264615a6c7720278b7d0b0ca61",
+      "label": 10,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 8,
+          "max_length": 66,
+          "total_points": 1883107,
+          "mean_length": 26.90152857142857
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 8,
+          "max_length": 66,
+          "total_points": 67778,
+          "mean_length": 27.1112
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 8,
+          "max_length": 66,
+          "total_points": 67390,
+          "mean_length": 26.956
+        }
+      }
+    },
+    "table": {
+      "sha256": "5a848897044e9da1dd075701c162b3126762d3505814cd1c8f3b30e8e988551a",
+      "label": 11,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 12,
+          "max_length": 58,
+          "total_points": 2063683,
+          "mean_length": 29.481185714285715
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 12,
+          "max_length": 58,
+          "total_points": 73911,
+          "mean_length": 29.5644
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 12,
+          "max_length": 58,
+          "total_points": 73908,
+          "mean_length": 29.5632
+        }
+      }
+    },
+    "clock": {
+      "sha256": "24b054648d85306bcf06078910ec96947a69c48c5c9463f1726bc95d43b19492",
+      "label": 12,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 25,
+          "max_length": 72,
+          "total_points": 2968442,
+          "mean_length": 42.40631428571429
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 25,
+          "max_length": 72,
+          "total_points": 106223,
+          "mean_length": 42.4892
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 25,
+          "max_length": 72,
+          "total_points": 106663,
+          "mean_length": 42.6652
+        }
+      }
+    },
+    "cup": {
+      "sha256": "24eb7f48e1a26a6b280dd08461cc4cff40bc923237a9437ffbb247a1df9c418d",
+      "label": 13,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 17,
+          "max_length": 77,
+          "total_points": 2518486,
+          "mean_length": 35.97837142857143
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 17,
+          "max_length": 77,
+          "total_points": 90550,
+          "mean_length": 36.22
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 17,
+          "max_length": 77,
+          "total_points": 90114,
+          "mean_length": 36.0456
+        }
+      }
+    },
+    "umbrella": {
+      "sha256": "c3aab9ce679839a6c42f7f8d40fa9e16610f67cf3ed42695910c6a96d9454f85",
+      "label": 14,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 19,
+          "max_length": 74,
+          "total_points": 2795546,
+          "mean_length": 39.93637142857143
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 19,
+          "max_length": 74,
+          "total_points": 100598,
+          "mean_length": 40.2392
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 19,
+          "max_length": 74,
+          "total_points": 98404,
+          "mean_length": 39.3616
+        }
+      }
+    },
+    "tree": {
+      "sha256": "f1bb733b49aabca05fd6417ed28cfabb45f22156cc0b7d23545d7b73230da855",
+      "label": 15,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 35,
+          "max_length": 176,
+          "total_points": 4880497,
+          "mean_length": 69.72138571428572
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 35,
+          "max_length": 176,
+          "total_points": 173236,
+          "mean_length": 69.2944
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 35,
+          "max_length": 176,
+          "total_points": 173693,
+          "mean_length": 69.4772
+        }
+      }
+    },
+    "flower": {
+      "sha256": "885ec725e49132886b916b8189bd5c9b04b9efb1dc109019b28f97dc88c9cd82",
+      "label": 16,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 39,
+          "max_length": 119,
+          "total_points": 4926532,
+          "mean_length": 70.37902857142858
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 39,
+          "max_length": 119,
+          "total_points": 177964,
+          "mean_length": 71.1856
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 39,
+          "max_length": 119,
+          "total_points": 175244,
+          "mean_length": 70.0976
+        }
+      }
+    },
+    "mushroom": {
+      "sha256": "ef4ed9b3931b7f8e360b39f409ff050d03f4432e66e4fd0f5a5314f3c9dd704f",
+      "label": 17,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 19,
+          "max_length": 71,
+          "total_points": 2427799,
+          "mean_length": 34.68284285714286
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 19,
+          "max_length": 71,
+          "total_points": 86289,
+          "mean_length": 34.5156
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 19,
+          "max_length": 71,
+          "total_points": 85591,
+          "mean_length": 34.2364
+        }
+      }
+    },
+    "cloud": {
+      "sha256": "af880caa628087c0036be1ab01011f3fb4139feafeca5b972e2308dd1020ae26",
+      "label": 18,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 32,
+          "max_length": 106,
+          "total_points": 4162224,
+          "mean_length": 59.460342857142855
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 32,
+          "max_length": 106,
+          "total_points": 148863,
+          "mean_length": 59.5452
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 32,
+          "max_length": 106,
+          "total_points": 147491,
+          "mean_length": 58.9964
+        }
+      }
+    },
+    "mountain": {
+      "sha256": "a070e8c2e95c1f550f4739b0a25043e6d4b4cee75b1b9c2e25d3f0b398d5a1b0",
+      "label": 19,
+      "splits": {
+        "train": {
+          "count": 70000,
+          "min_length": 10,
+          "max_length": 58,
+          "total_points": 1774470,
+          "mean_length": 25.34957142857143
+        },
+        "valid": {
+          "count": 2500,
+          "min_length": 10,
+          "max_length": 58,
+          "total_points": 63056,
+          "mean_length": 25.2224
+        },
+        "test": {
+          "count": 2500,
+          "min_length": 10,
+          "max_length": 58,
+          "total_points": 62932,
+          "mean_length": 25.1728
+        }
+      }
+    }
+  }
+}

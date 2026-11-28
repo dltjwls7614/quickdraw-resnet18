@@ -1,0 +1,27 @@
+{
+  "validation_only": true,
+  "test_opened": false,
+  "official_test_run": false,
+  "frozen_checkpoint_sha256": "8e005a8c7897067297f5b81e7b634ea73acb9288ced938e50b1345ef4a5ceb63",
+  "selected_settings": {
+    "fixed_0_90": {
+      "threshold": 0.9
+    },
+    "fixed_C_tuned": {
+      "threshold": 0.8996855616569519
+    },
+    "TEASER": {
+      "gamma": 100,
+      "v": 2
+    },
+    "CALIMERA": {
+      "alpha": 0.3
+    },
+    "experimental_TEASER_CALIMERA_AND": {
+      "gamma": 100,
+      "v": 1,
+      "alpha": 1,
+      "combination": "same observation timestep AND"
+    }
+  }
+}

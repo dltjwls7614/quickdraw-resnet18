@@ -1,0 +1,46 @@
+# Python environments, bytecode, local configuration and credentials
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials/
+.ssh/
+
+# Datasets and generated caches (keep the shared validation split below)
+data/raw/
+data/packed/
+data/cache/
+**/cache/
+*.npy
+*.npz
+!vendor/quickdraw-early-classification-main/data_splits/validation_partitions.npz
+
+# Model/checkpoint and serialized estimator files
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.joblib
+checkpoints/
+models/
+runs/**/last.pt
+artifacts/TEASER_CALIMERA/output/models/
+artifacts/STOP_SCORE_B0_B4/checkpoints/
+
+# Large individual results and archives
+**/*per_sketch*.csv
+**/shards/
+*.zip
+
+# Local runtime state/logs and lock files
+*.log
+*.lock
+artifacts/TEASER_CALIMERA/output/cache/
+artifacts/STOP_SCORE_B0_B4/cache/

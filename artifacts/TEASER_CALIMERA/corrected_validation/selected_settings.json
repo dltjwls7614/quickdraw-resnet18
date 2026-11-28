@@ -1,0 +1,12 @@
+{
+  "validation_only": true,
+  "official_test_run": false,
+  "source_selection": "corrected_validation/selection.json",
+  "accuracy_target_C": 0.918,
+  "policy": "experimental TEASER+CALIMERA same-timestep AND",
+  "gamma": 1,
+  "v": 3,
+  "alpha": 1.0,
+  "matched_accuracy_fixed_threshold_C_only": 0.9028542041778564,
+  "test_reexecution_authorized": false
+}

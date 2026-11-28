@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "per_sketch_rows": {
+    "fixed_090": 50000,
+    "fixed_c_tuned": 50000,
+    "fixed_match_teaser": 50000,
+    "fixed_match_calimera": 50000,
+    "teaser_g100_v2": 50000,
+    "calimera_a0p3": 50000,
+    "combined_corrected_g1_v3_a1": 50000,
+    "fixed_match_corrected_combined": 50000
+  },
+  "unique_test_IDs_each_policy": true,
+  "all_ids_0_to_49999": true,
+  "class_counts_2500_each": true,
+  "csv_aggregate_equals_metrics_json": true,
+  "settings_loaded_full_precision_from_corrected_validation": true,
+  "combined_policy_uses_validation_combined_step": true,
+  "two_new_policies_independent_sequential_runs": true,
+  "policies_independent_no_shared_CNN_forward": true,
+  "old_invalid_combination_and_control_excluded": true,
+  "valid_baseline_and_individual_results_reused": true,
+  "retraining": false,
+  "test_based_retuning": false,
+  "test_cache_rebuilt": false,
+  "validation_selection_post_test_observation_recorded": true,
+  "matched_control_threshold_exact": 0.9028542041778564,
+  "paired_new_combined_vs_matched": {
+    "paired_ids": 50000,
+    "bootstrap_replicates": 2000,
+    "seed": 20261127,
+    "accuracy_difference_candidate_minus_control_pp": 0.196,
+    "accuracy_difference_95pct_CI_pp": [
+      0.013999999999999999,
+      0.386
+    ],
+    "earliness_difference_candidate_minus_control_pp": 5.5078000000000005,
+    "earliness_difference_95pct_CI_pp": [
+      5.31039,
+      5.69765
+    ]
+  }
+}

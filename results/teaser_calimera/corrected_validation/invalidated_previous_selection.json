@@ -1,0 +1,68 @@
+{
+  "reason": "invalidated after combined validation state-update bug",
+  "previous_selection": {
+    "criterion": "accuracy >= fixed_0.90 C accuracy 0.918; minimum earliness; ties broken by higher accuracy then lexicographic name",
+    "selected": {
+      "name": "COMBINED gamma=100, v=1, alpha=1",
+      "Stopping Accuracy": 0.9203,
+      "Mean Earliness": 0.61324,
+      "Mean CNN forward count": 6.12945,
+      "CNN cumulative MACs": 907502241.4848001,
+      "Accuracy x (1-Earliness) harmonic mean": 0.5446348721558306,
+      "stopping_timestep_counts": [
+        507,
+        2535,
+        2803,
+        2392,
+        1823,
+        1268,
+        898,
+        637,
+        381,
+        6756
+      ],
+      "gamma": 100,
+      "v": 1,
+      "alpha": 1,
+      "experimental_policy": true
+    },
+    "best_harmonic_mean": {
+      "name": "COMBINED gamma=100, v=1, alpha=1",
+      "Stopping Accuracy": 0.9203,
+      "Mean Earliness": 0.61324,
+      "Mean CNN forward count": 6.12945,
+      "CNN cumulative MACs": 907502241.4848001,
+      "Accuracy x (1-Earliness) harmonic mean": 0.5446348721558306,
+      "stopping_timestep_counts": [
+        507,
+        2535,
+        2803,
+        2392,
+        1823,
+        1268,
+        898,
+        637,
+        381,
+        6756
+      ],
+      "gamma": 100,
+      "v": 1,
+      "alpha": 1,
+      "experimental_policy": true
+    },
+    "matched_accuracy_fixed_threshold": {
+      "threshold": 0.9058934450149536,
+      "Stopping Accuracy": 0.9203,
+      "Mean Earliness": 0.51335,
+      "Mean CNN forward count": 5.13125,
+      "CNN cumulative MACs": 759712678.4,
+      "Accuracy x (1-Earliness) harmonic mean": 0.6366452183801841
+    }
+  },
+  "previous_frozen_test_setting": {
+    "gamma": 100,
+    "v": 1,
+    "alpha": 1,
+    "combination": "same observation timestep AND"
+  }
+}

@@ -1,0 +1,9 @@
+# Validation combination correction (audit addendum)
+
+The frozen test policy remains gamma=100, v=1, alpha=1. No test-driven selection or test rerun was performed.
+
+The previous combined C simulation in `continue_validation.py` used `active = unique_prefix & (teaser_stop == 10)` for counter updates. After standalone TEASER first reached v, the counter stopped advancing even when CALIMERA waited. This caused the combined policy to stop only if CALIMERA agreed on that first TEASER recommendation; otherwise it generally fell through to 100%. Replaying that code reproduces the old 20,000-C histogram and 92.030% / 61.324% exactly.
+
+The final test evaluator's intended same-timestep AND logic was replayed on every C cache sketch. Its 20,000 stopping decisions match the corrected C replay exactly (zero differences). Corrected C metrics for frozen gamma=100, v=1, alpha=1 are accuracy 91.320% and earliness 48.195%, histogram [507, 2962, 3532, 3523, 2732, 2039, 1582, 1120, 687, 1316]. A C-only matched fixed threshold for that corrected accuracy is 0.885197043419, with accuracy 91.320% and earliness 49.245%. It was not run on test. The old combined grid (90 rows), combined selection/auxiliary selection, and old matched threshold .905893445 are invalid for the corrected combined implementation. All fixed-only, TEASER-only, and CALIMERA-only validation results remain unaffected.
+
+The validation and test implementations use the same 22 features and estimator paths. Validation concatenation promoted features to float64; the test evaluator used float32. After casting, all feature values matched, and this produced zero C stopping-step differences. The test environment recorded SHA256 for the loaded SVM and KernelRidge files; historical validation state recorded completed fit paths but did not persist estimator SHA256 values, so historical byte equality cannot be independently proved.

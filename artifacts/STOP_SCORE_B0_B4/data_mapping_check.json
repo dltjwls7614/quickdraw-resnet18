@@ -1,0 +1,32 @@
+{
+  "partition_ids_exact_cover": true,
+  "partition_counts": {
+    "model_selection": 10000,
+    "screening": 20000,
+    "calibration": 20000
+  },
+  "resnet_cache_row_mapping": "original_id == class-major packed-store row",
+  "all_50000_id_labels_and_point_counts_valid": true,
+  "class_order": [
+    "cat",
+    "dog",
+    "rabbit",
+    "elephant",
+    "fish",
+    "car",
+    "bus",
+    "bicycle",
+    "airplane",
+    "train",
+    "chair",
+    "table",
+    "clock",
+    "cup",
+    "umbrella",
+    "tree",
+    "flower",
+    "mushroom",
+    "cloud",
+    "mountain"
+  ]
+}

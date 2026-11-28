@@ -1,0 +1,43 @@
+{
+  "n_sketches": 256,
+  "prefixes_rendered": 768,
+  "elapsed_inference_batch64_s": 0.15436939800002847,
+  "prefixes_per_s": 4975.079322391724,
+  "equiv_sketches_all10_per_s": 497.50793223917236,
+  "batch1_comparison_n": 30,
+  "batch1_max_abs_logit_diff": 3.814697265625e-06,
+  "batch1_mean_abs_logit_diff": 1.851717684075993e-06,
+  "batch1_subset_s": 0.07589547300000277,
+  "gpu_peak_allocated_bytes": 90070528,
+  "data_observation": {
+    "class_order": [
+      "cat",
+      "dog",
+      "rabbit",
+      "elephant",
+      "fish",
+      "car",
+      "bus",
+      "bicycle",
+      "airplane",
+      "train",
+      "chair",
+      "table",
+      "clock",
+      "cup",
+      "umbrella",
+      "tree",
+      "flower",
+      "mushroom",
+      "cloud",
+      "mountain"
+    ],
+    "valid_rows": 50000,
+    "labels_match_class_major": true,
+    "length_samples": [
+      83,
+      83,
+      83
+    ]
+  }
+}

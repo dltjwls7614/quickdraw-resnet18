@@ -1,0 +1,812 @@
+{
+  "status": "FULL_TEST",
+  "official_test": true,
+  "test_samples": 50000,
+  "validation_is_tuning_only": true,
+  "test_results_are_final_holdout": true,
+  "settings_sha256": "d0693b5e93ed16b73472fa09110b0d60d18806069945a30698f27722482d2f2a",
+  "checkpoint_sha256": "8e005a8c7897067297f5b81e7b634ea73acb9288ced938e50b1345ef4a5ceb63",
+  "manifest_sha256": "bc63a591f422c458f318d45de247ee7ca5ff04bd0f5709b55796c49fdf121497",
+  "backbone_parameters": 11186772,
+  "single_forward_cnn_macs": 148056064,
+  "environment": {
+    "python": "3.10.12",
+    "pytorch": "2.8.0+cu128",
+    "torchvision": "0.23.0+cu128",
+    "numpy": "2.2.6",
+    "pillow": "11.3.0",
+    "scikit_learn": "1.7.2",
+    "cuda_runtime": "12.8",
+    "cudnn": 91002,
+    "gpu": "NVIDIA L4",
+    "cpu_threads": 2,
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "precision": "FP32",
+    "batch_size": 1
+  },
+  "latency_boundary": {
+    "A": "synchronized perf_counter around one FP32 CNN forward, softmax, max and CPU scalar reads; excludes rendering, input tensor preparation, host-to-device input transfer and data loading; matching prior baseline definition",
+    "B": "A plus per-policy measured feature D2H/feature creation and stop-policy CPU computation; CALIMERA inference is KRR only because calibration was used to fit stopping costs and is not part of the stored CALIMERA test-time stop rule. No per-example calibrator artifact is invoked.",
+    "note": "CNN forward is shared once while multiple policies remain active. Each policy receives its own attributable CNN/readout time plus separately timed controller overhead; other policies’ controller time is excluded."
+  },
+  "policies": {
+    "fixed_090": {
+      "display_name": "fixed 0.90 baseline",
+      "setting": {
+        "key": "fixed_090",
+        "kind": "fixed",
+        "threshold": 0.9,
+        "source": "fixed 0.90 baseline"
+      },
+      "stopping_accuracy_percent": 91.938,
+      "mean_earliness_percent": 50.6502,
+      "mean_actual_point_fraction_percent": 51.513151995912644,
+      "mean_cnn_forward_count": 5.06304,
+      "cnn_macs_per_sketch_mean": 749613774.27456,
+      "cnn_macs_one_forward": 148056064,
+      "latency_cnn_softmax_readout_ms_mean": 12.334533251340599,
+      "latency_full_policy_ms_mean": 12.338171099899029,
+      "stop_step_histogram": [
+        1394,
+        6332,
+        8214,
+        8044,
+        6645,
+        5642,
+        4523,
+        3188,
+        2047,
+        3971
+      ],
+      "forced_100_percent_count": 3971,
+      "correct_count": 45969,
+      "sample_count": 50000,
+      "class_counts": [
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500
+      ],
+      "policy_model_size_bytes": 0,
+      "latency_measurement_repetitions": 1
+    },
+    "fixed_c_tuned": {
+      "display_name": "C-tuned fixed",
+      "setting": {
+        "key": "fixed_c_tuned",
+        "kind": "fixed",
+        "threshold": 0.8996855616569519,
+        "source": "C-tuned fixed"
+      },
+      "stopping_accuracy_percent": 91.926,
+      "mean_earliness_percent": 50.612399999999994,
+      "mean_actual_point_fraction_percent": 51.47567869776375,
+      "mean_cnn_forward_count": 5.05926,
+      "cnn_macs_per_sketch_mean": 749054122.35264,
+      "cnn_macs_one_forward": 148056064,
+      "latency_cnn_softmax_readout_ms_mean": 12.325277792680529,
+      "latency_full_policy_ms_mean": 12.327132525077294,
+      "stop_step_histogram": [
+        1399,
+        6340,
+        8227,
+        8049,
+        6649,
+        5634,
+        4519,
+        3181,
+        2044,
+        3958
+      ],
+      "forced_100_percent_count": 3958,
+      "correct_count": 45963,
+      "sample_count": 50000,
+      "class_counts": [
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500
+      ],
+      "policy_model_size_bytes": 0,
+      "latency_measurement_repetitions": 1
+    },
+    "fixed_match_teaser": {
+      "display_name": "TEASER matched-accuracy C threshold",
+      "setting": {
+        "key": "fixed_match_teaser",
+        "kind": "fixed",
+        "threshold": 0.9009177088737488,
+        "source": "TEASER matched-accuracy C threshold"
+      },
+      "stopping_accuracy_percent": 91.982,
+      "mean_earliness_percent": 50.7568,
+      "mean_actual_point_fraction_percent": 51.618880614689175,
+      "mean_cnn_forward_count": 5.0737,
+      "cnn_macs_per_sketch_mean": 751192051.9168,
+      "cnn_macs_one_forward": 148056064,
+      "latency_cnn_softmax_readout_ms_mean": 12.360490893840678,
+      "latency_full_policy_ms_mean": 12.361924710460917,
+      "stop_step_histogram": [
+        1380,
+        6293,
+        8188,
+        8040,
+        6634,
+        5665,
+        4536,
+        3202,
+        2054,
+        4008
+      ],
+      "forced_100_percent_count": 4008,
+      "correct_count": 45991,
+      "sample_count": 50000,
+      "class_counts": [
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500
+      ],
+      "policy_model_size_bytes": 0,
+      "latency_measurement_repetitions": 1
+    },
+    "fixed_match_calimera": {
+      "display_name": "CALIMERA matched-accuracy C threshold",
+      "setting": {
+        "key": "fixed_match_calimera",
+        "kind": "fixed",
+        "threshold": 0.9581948518753052,
+        "source": "CALIMERA matched-accuracy C threshold"
+      },
+      "stopping_accuracy_percent": 93.65599999999999,
+      "mean_earliness_percent": 58.6026,
+      "mean_actual_point_fraction_percent": 59.39525300697854,
+      "mean_cnn_forward_count": 5.85804,
+      "cnn_macs_per_sketch_mean": 867318345.15456,
+      "cnn_macs_one_forward": 148056064,
+      "latency_cnn_softmax_readout_ms_mean": 14.269999140140307,
+      "latency_full_policy_ms_mean": 14.271822660822119,
+      "stop_step_histogram": [
+        589,
+        3935,
+        6317,
+        7019,
+        6584,
+        6075,
+        5301,
+        3929,
+        2892,
+        7359
+      ],
+      "forced_100_percent_count": 7359,
+      "correct_count": 46828,
+      "sample_count": 50000,
+      "class_counts": [
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500
+      ],
+      "policy_model_size_bytes": 0,
+      "latency_measurement_repetitions": 1
+    },
+    "fixed_match_combined": {
+      "display_name": "Legacy combined fixed threshold (0.905893; old C target invalidated)",
+      "setting": {
+        "key": "fixed_match_combined",
+        "kind": "fixed",
+        "threshold": 0.9058934450149536,
+        "source": "Legacy combined fixed threshold (0.905893; old C target invalidated)"
+      },
+      "stopping_accuracy_percent": 92.152,
+      "mean_earliness_percent": 51.278,
+      "mean_actual_point_fraction_percent": 52.13653948785674,
+      "mean_cnn_forward_count": 5.1258,
+      "cnn_macs_per_sketch_mean": 758905772.8512,
+      "cnn_macs_one_forward": 148056064,
+      "latency_cnn_softmax_readout_ms_mean": 12.487391514861775,
+      "latency_full_policy_ms_mean": 12.488851252898275,
+      "stop_step_histogram": [
+        1309,
+        6107,
+        8078,
+        7984,
+        6638,
+        5715,
+        4623,
+        3248,
+        2108,
+        4190
+      ],
+      "forced_100_percent_count": 4190,
+      "correct_count": 46076,
+      "sample_count": 50000,
+      "class_counts": [
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500
+      ],
+      "policy_model_size_bytes": 0,
+      "latency_measurement_repetitions": 1,
+      "validation_match_status": "invalid matched control after C evaluator bug correction"
+    },
+    "teaser_g100_v2": {
+      "display_name": "selected TEASER",
+      "setting": {
+        "key": "teaser_g100_v2",
+        "kind": "teaser",
+        "gamma": 100,
+        "v": 2,
+        "source": "selected TEASER"
+      },
+      "stopping_accuracy_percent": 92.19800000000001,
+      "mean_earliness_percent": 59.9666,
+      "mean_actual_point_fraction_percent": 60.702070612864524,
+      "mean_cnn_forward_count": 5.99426,
+      "cnn_macs_per_sketch_mean": 887486542.19264,
+      "cnn_macs_one_forward": 148056064,
+      "latency_cnn_softmax_readout_ms_mean": 14.604952196418498,
+      "latency_full_policy_ms_mean": 16.839936983514143,
+      "stop_step_histogram": [
+        0,
+        3679,
+        5736,
+        7148,
+        7335,
+        6401,
+        4756,
+        4122,
+        2904,
+        7919
+      ],
+      "forced_100_percent_count": 7919,
+      "correct_count": 46099,
+      "sample_count": 50000,
+      "class_counts": [
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500
+      ],
+      "policy_model_size_bytes": 1405126,
+      "latency_measurement_repetitions": 1
+    },
+    "calimera_a0p3": {
+      "display_name": "selected CALIMERA",
+      "setting": {
+        "key": "calimera_a0p3",
+        "kind": "calimera",
+        "alpha": 0.3,
+        "source": "selected CALIMERA"
+      },
+      "stopping_accuracy_percent": 93.618,
+      "mean_earliness_percent": 56.4212,
+      "mean_actual_point_fraction_percent": 57.29909754142214,
+      "mean_cnn_forward_count": 5.64022,
+      "cnn_macs_per_sketch_mean": 835068773.29408,
+      "cnn_macs_one_forward": 148056064,
+      "latency_cnn_softmax_readout_ms_mean": 13.74162816628066,
+      "latency_full_policy_ms_mean": 18.362427866415892,
+      "stop_step_histogram": [
+        28,
+        3439,
+        6669,
+        8891,
+        6317,
+        6851,
+        6002,
+        4608,
+        3890,
+        3305
+      ],
+      "forced_100_percent_count": 3305,
+      "correct_count": 46809,
+      "sample_count": 50000,
+      "class_counts": [
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500
+      ],
+      "policy_model_size_bytes": 3316383,
+      "latency_measurement_repetitions": 1
+    },
+    "combined_g100_v1_a1": {
+      "display_name": "experimental same-timestep AND",
+      "setting": {
+        "key": "combined_g100_v1_a1",
+        "kind": "combined",
+        "gamma": 100,
+        "v": 1,
+        "alpha": 1,
+        "source": "experimental same-timestep AND"
+      },
+      "stopping_accuracy_percent": 91.496,
+      "mean_earliness_percent": 48.1248,
+      "mean_actual_point_fraction_percent": 48.994285002237845,
+      "mean_cnn_forward_count": 4.81058,
+      "cnn_macs_per_sketch_mean": 712235540.35712,
+      "cnn_macs_one_forward": 148056064,
+      "latency_cnn_softmax_readout_ms_mean": 11.721356227500054,
+      "latency_full_policy_ms_mean": 16.76006261155231,
+      "stop_step_histogram": [
+        1267,
+        7219,
+        8817,
+        8943,
+        7093,
+        5009,
+        4011,
+        2814,
+        1682,
+        3145
+      ],
+      "forced_100_percent_count": 3145,
+      "correct_count": 45748,
+      "sample_count": 50000,
+      "class_counts": [
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500,
+        2500
+      ],
+      "policy_model_size_bytes": 4721509,
+      "latency_measurement_repetitions": 1
+    }
+  },
+  "accuracy_by_observation_percent_reused": {
+    "10": 36.112,
+    "20": 55.035999999999994,
+    "30": 68.4,
+    "40": 77.816,
+    "50": 83.804,
+    "60": 88.03999999999999,
+    "70": 91.012,
+    "80": 93.106,
+    "90": 94.216,
+    "100": 94.34
+  },
+  "accuracy_curve_source": "${PROJECT_ROOT}/results/resnet18_64_seed0_30ep_official_test/metrics.json",
+  "curve_recomputed": false,
+  "gpu_peak_allocated_bytes": 80675840,
+  "completed_shards": 200,
+  "baseline_remeasurement_audit": {
+    "existing_result": "${PROJECT_ROOT}/results/resnet18_64_seed0_30ep_official_test",
+    "identical_per_sketch_label_prediction_stop_forward_and_correct": true,
+    "compared_sketches": 50000,
+    "previous_latency_A_ms": 11.8844990447795,
+    "remeasured_latency_A_ms": 12.334533251340599,
+    "latency_difference_ms": 0.4500342065610994,
+    "latency_variation_note": "Latency can vary with clock/thermal/load conditions; decision outputs must match exactly."
+  },
+  "paired_bootstrap_vs_fixed_090": {
+    "fixed_c_tuned_vs_fixed_090": {
+      "paired_test_ids": 50000,
+      "bootstrap_replicates": 2000,
+      "seed": 20261125,
+      "accuracy_difference_percentage_points": -0.012,
+      "accuracy_difference_95pct_CI_percentage_points": [
+        -0.026,
+        0.0
+      ],
+      "earliness_difference_percentage_points": -0.0378,
+      "earliness_difference_95pct_CI_percentage_points": [
+        -0.0476,
+        -0.029
+      ]
+    },
+    "fixed_match_teaser_vs_fixed_090": {
+      "paired_test_ids": 50000,
+      "bootstrap_replicates": 2000,
+      "seed": 20261125,
+      "accuracy_difference_percentage_points": 0.044000000000000004,
+      "accuracy_difference_95pct_CI_percentage_points": [
+        0.024,
+        0.066
+      ],
+      "earliness_difference_percentage_points": 0.10659999999999999,
+      "earliness_difference_95pct_CI_percentage_points": [
+        0.09179999999999999,
+        0.12279999999999999
+      ]
+    },
+    "fixed_match_calimera_vs_fixed_090": {
+      "paired_test_ids": 50000,
+      "bootstrap_replicates": 2000,
+      "seed": 20261125,
+      "accuracy_difference_percentage_points": 1.718,
+      "accuracy_difference_95pct_CI_percentage_points": [
+        1.57395,
+        1.8620499999999998
+      ],
+      "earliness_difference_percentage_points": 7.952400000000001,
+      "earliness_difference_95pct_CI_percentage_points": [
+        7.842154999999999,
+        8.0764
+      ]
+    },
+    "fixed_match_combined_vs_fixed_090": {
+      "paired_test_ids": 50000,
+      "bootstrap_replicates": 2000,
+      "seed": 20261125,
+      "accuracy_difference_percentage_points": 0.214,
+      "accuracy_difference_95pct_CI_percentage_points": [
+        0.166,
+        0.262
+      ],
+      "earliness_difference_percentage_points": 0.6278,
+      "earliness_difference_95pct_CI_percentage_points": [
+        0.592795,
+        0.6638050000000001
+      ]
+    },
+    "teaser_g100_v2_vs_fixed_090": {
+      "paired_test_ids": 50000,
+      "bootstrap_replicates": 2000,
+      "seed": 20261125,
+      "accuracy_difference_percentage_points": 0.26,
+      "accuracy_difference_95pct_CI_percentage_points": [
+        0.06795000000000001,
+        0.4640499999999997
+      ],
+      "earliness_difference_percentage_points": 9.316400000000002,
+      "earliness_difference_95pct_CI_percentage_points": [
+        9.135965000000002,
+        9.49361
+      ]
+    },
+    "calimera_a0p3_vs_fixed_090": {
+      "paired_test_ids": 50000,
+      "bootstrap_replicates": 2000,
+      "seed": 20261125,
+      "accuracy_difference_percentage_points": 1.68,
+      "accuracy_difference_95pct_CI_percentage_points": [
+        1.53995,
+        1.818
+      ],
+      "earliness_difference_percentage_points": 5.771000000000001,
+      "earliness_difference_95pct_CI_percentage_points": [
+        5.6635800000000005,
+        5.87961
+      ]
+    },
+    "combined_g100_v1_a1_vs_fixed_090": {
+      "paired_test_ids": 50000,
+      "bootstrap_replicates": 2000,
+      "seed": 20261125,
+      "accuracy_difference_percentage_points": -0.44200000000000006,
+      "accuracy_difference_95pct_CI_percentage_points": [
+        -0.6120499999999999,
+        -0.28400000000000003
+      ],
+      "earliness_difference_percentage_points": -2.5253999999999994,
+      "earliness_difference_95pct_CI_percentage_points": [
+        -2.6498049999999997,
+        -2.400185
+      ]
+    }
+  },
+  "paired_bootstrap_vs_matched_fixed_controls": {
+    "teaser_g100_v2_vs_fixed_match_teaser": {
+      "paired_test_ids": 50000,
+      "bootstrap_replicates": 2000,
+      "seed": 20261125,
+      "accuracy_difference_percentage_points": 0.216,
+      "accuracy_difference_95pct_CI_percentage_points": [
+        0.015950000000000002,
+        0.41204999999999975
+      ],
+      "earliness_difference_percentage_points": 9.209800000000001,
+      "earliness_difference_95pct_CI_percentage_points": [
+        9.02355,
+        9.391205
+      ],
+      "interpretation": "candidate minus its C-selected matched-accuracy fixed threshold"
+    },
+    "calimera_a0p3_vs_fixed_match_calimera": {
+      "paired_test_ids": 50000,
+      "bootstrap_replicates": 2000,
+      "seed": 20261125,
+      "accuracy_difference_percentage_points": -0.038,
+      "accuracy_difference_95pct_CI_percentage_points": [
+        -0.15,
+        0.068
+      ],
+      "earliness_difference_percentage_points": -2.1813999999999996,
+      "earliness_difference_95pct_CI_percentage_points": [
+        -2.289605,
+        -2.07179
+      ],
+      "interpretation": "candidate minus its C-selected matched-accuracy fixed threshold"
+    }
+  },
+  "per_sketch_aggregate_checks": {
+    "rows": 50000,
+    "unique_ids": 50000,
+    "each_class_2500": true,
+    "all_csv_metrics_recomputed": true
+  },
+  "paired_bootstrap_vs_legacy_fixed_control": {
+    "combined_vs_legacy_fixed_combined_threshold": {
+      "paired_test_ids": 50000,
+      "bootstrap_replicates": 2000,
+      "seed": 20261125,
+      "accuracy_difference_percentage_points": -0.656,
+      "accuracy_difference_95pct_CI_percentage_points": [
+        -0.822,
+        -0.504
+      ],
+      "earliness_difference_percentage_points": -3.1532000000000004,
+      "earliness_difference_95pct_CI_percentage_points": [
+        -3.2896050000000003,
+        -3.0201550000000004
+      ],
+      "interpretation": "descriptive candidate-minus-legacy-threshold result only; threshold was matched to the invalid old C combined accuracy"
+    }
+  },
+  "validation_combination_audit": {
+    "bug_confirmed": true,
+    "affected_artifacts": [
+      "all 90 combined candidate validation rows",
+      "combined validation primary selection",
+      "combined validation harmonic-mean report",
+      "combined C matched fixed threshold 0.905893445"
+    ],
+    "unaffected": [
+      "fixed baselines",
+      "TEASER-only candidates",
+      "CALIMERA-only candidates",
+      "official test model files/checkpoint",
+      "official test per-sketch predictions for frozen gamma=100,v=1,alpha=1"
+    ],
+    "original_reported_validation_accuracy": 0.9203,
+    "original_reported_validation_earliness": 61.324,
+    "corrected_replay_accuracy_C": 91.32000000000001,
+    "corrected_replay_earliness_C": 48.195,
+    "corrected_replay_matches_final_test_evaluator_per_sketch": true,
+    "corrected_C_matched_fixed_threshold_audit_only": {
+      "threshold": 0.8851970434188843,
+      "Stopping Accuracy": 0.9132,
+      "Mean Earliness": 0.492455
+    },
+    "frozen_test_setting_changed": false,
+    "test_based_retuning": false,
+    "historical_validation_estimator_SHA256_available": false
+  },
+  "latency_execution_accounting": {
+    "test_samples_used_for_audit": 32,
+    "per_policy_warmup_samples": 5,
+    "all_eight_methods_executed_independently_one_method_at_a_time": true,
+    "joint_full_run_CNN_forward_sharing": "one CNN forward per distinct prefix while any policy remains active; policy stop states are evaluated after that shared forward",
+    "latency_B_definition": "attributed per-policy sum: that policy’s CNN/readout steps plus its separately timed controller decisions; shared feature-transfer/creation time is charged to each active learned policy. This is not eight independent full-test wall times.",
+    "joint_run_wall_minutes_from_progress": 27.26380276041667,
+    "sum_of_eight_full_test_mean_B_ms_per_sketch": 115.75032971063999,
+    "sum_of_eight_mean_B_x_50000_minutes": 96.4586080922,
+    "independent_smoke_all_policies_wall_seconds_including_render_prepare": 5.037049315000331,
+    "independent_smoke_sum_B_ms": 3343.1814220166416,
+    "per_policy": {
+      "fixed_090": {
+        "sample_count": 32,
+        "decisions_exactly_match_joint_full_test_rows": true,
+        "independent_mean_A_ms": 10.830016343817306,
+        "joint_attributed_mean_A_ms_same_ids": 10.777922749738877,
+        "independent_mean_B_ms": 10.83273509374294,
+        "joint_attributed_mean_B_ms_same_ids": 10.780787718459806,
+        "B_relative_difference_percent": 0.481851388226362,
+        "independent_B_sum_ms": 346.6475229997741
+      },
+      "fixed_c_tuned": {
+        "sample_count": 32,
+        "decisions_exactly_match_joint_full_test_rows": true,
+        "independent_mean_A_ms": 10.901939718763742,
+        "joint_attributed_mean_A_ms_same_ids": 10.777922749738877,
+        "independent_mean_B_ms": 10.905073437555757,
+        "joint_attributed_mean_B_ms_same_ids": 10.779722530941171,
+        "B_relative_difference_percent": 1.1628398250028038,
+        "independent_B_sum_ms": 348.9623500017842
+      },
+      "fixed_match_teaser": {
+        "sample_count": 32,
+        "decisions_exactly_match_joint_full_test_rows": true,
+        "independent_mean_A_ms": 10.819483906033156,
+        "joint_attributed_mean_A_ms_same_ids": 10.777922749738877,
+        "independent_mean_B_ms": 10.822348531206671,
+        "joint_attributed_mean_B_ms_same_ids": 10.779098624851713,
+        "B_relative_difference_percent": 0.4012386179976568,
+        "independent_B_sum_ms": 346.3151529986135
+      },
+      "fixed_match_calimera": {
+        "sample_count": 32,
+        "decisions_exactly_match_joint_full_test_rows": true,
+        "independent_mean_A_ms": 13.352534125175453,
+        "joint_attributed_mean_A_ms_same_ids": 13.251263656030687,
+        "independent_mean_B_ms": 13.355939875310696,
+        "joint_attributed_mean_B_ms_same_ids": 13.252964562354919,
+        "B_relative_difference_percent": 0.7769983272141179,
+        "independent_B_sum_ms": 427.3900760099423
+      },
+      "fixed_match_combined": {
+        "sample_count": 32,
+        "decisions_exactly_match_joint_full_test_rows": true,
+        "independent_mean_A_ms": 10.948518687627029,
+        "joint_attributed_mean_A_ms_same_ids": 11.0026992809793,
+        "independent_mean_B_ms": 10.951274156354884,
+        "joint_attributed_mean_B_ms_same_ids": 11.003870937258853,
+        "B_relative_difference_percent": -0.47798434936088263,
+        "independent_B_sum_ms": 350.4407730033563
+      },
+      "teaser_g100_v2": {
+        "sample_count": 32,
+        "decisions_exactly_match_joint_full_test_rows": true,
+        "independent_mean_A_ms": 13.367967125219593,
+        "joint_attributed_mean_A_ms_same_ids": 13.416057062300979,
+        "independent_mean_B_ms": 15.48584962515065,
+        "joint_attributed_mean_B_ms_same_ids": 15.480703531153495,
+        "B_relative_difference_percent": 0.0332419904999659,
+        "independent_B_sum_ms": 495.5471880048208
+      },
+      "calimera_a0p3": {
+        "sample_count": 32,
+        "decisions_exactly_match_joint_full_test_rows": true,
+        "independent_mean_A_ms": 12.53650115629057,
+        "joint_attributed_mean_A_ms_same_ids": 12.722650593488538,
+        "independent_mean_B_ms": 17.162855562418144,
+        "joint_attributed_mean_B_ms_same_ids": 17.00671406219101,
+        "B_relative_difference_percent": 0.9181168076099144,
+        "independent_B_sum_ms": 549.2113779973806
+      },
+      "combined_g100_v1_a1": {
+        "sample_count": 32,
+        "decisions_exactly_match_joint_full_test_rows": true,
+        "independent_mean_A_ms": 10.240519156241135,
+        "joint_attributed_mean_A_ms_same_ids": 10.207831874808448,
+        "independent_mean_B_ms": 14.958343156280307,
+        "joint_attributed_mean_B_ms_same_ids": 14.629403812477904,
+        "B_relative_difference_percent": 2.248480854167423,
+        "independent_B_sum_ms": 478.6669810009698
+      }
+    },
+    "no_full_test_repeated": true,
+    "no_policy_settings_changed": true
+  },
+  "csv_recalculation_audit": {
+    "all_eight_policy_metrics_recalculated_from_per_sketch_csv": true,
+    "baseline_and_matched_differences_recalculated": true,
+    "TEASER_matched_accuracy_difference_candidate_minus_control_pp": 0.216,
+    "TEASER_matched_accuracy_bootstrap_CI_independent_seed_7162026_pp": [
+      0.013999999999999999,
+      0.41200000000000003
+    ],
+    "bootstrap_CI_direction_positive": true
+  }
+}

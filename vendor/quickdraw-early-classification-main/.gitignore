@@ -1,0 +1,30 @@
+# 큰 파일은 레포에 올리지 않는다: 데이터, 체크포인트, 실행 로그
+data/
+runs/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+
+# 수업 자료
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 에디터 / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 팀원에게 받은 자료 (모델, 예측 저장본) — 크기가 커서 올리지 않는다
+handoff/
+*.zip
+
+# 예외: valid 내부 분할 인덱스 (작은 파일, 실험 재현에 필요)
+!data_splits/*.npz

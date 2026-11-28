@@ -1,0 +1,176 @@
+{
+  "validation_only": true,
+  "test_opened": false,
+  "baseline_accuracy_target": 0.918,
+  "selections": {
+    "TEASER": {
+      "criterion": "accuracy >= fixed_0.90 C accuracy 0.918; minimum earliness; ties broken by higher accuracy then lexicographic name",
+      "selected": {
+        "name": "TEASER gamma=100, v=2",
+        "Stopping Accuracy": 0.91855,
+        "Mean Earliness": 0.5982149999999999,
+        "Mean CNN forward count": 5.9795,
+        "CNN cumulative MACs": 885301234.688,
+        "Accuracy x (1-Earliness) harmonic mean": 0.5590393525128093,
+        "stopping_timestep_counts": [
+          0,
+          1448,
+          2380,
+          2905,
+          2905,
+          2520,
+          1922,
+          1584,
+          1144,
+          3192
+        ],
+        "gamma": 100,
+        "v": 2
+      },
+      "best_harmonic_mean": {
+        "name": "TEASER gamma=100, v=1",
+        "Stopping Accuracy": 0.79645,
+        "Mean Earliness": 0.368645,
+        "Mean CNN forward count": 3.68505,
+        "CNN cumulative MACs": 545593998.6432,
+        "Accuracy x (1-Earliness) harmonic mean": 0.7043576535311193,
+        "stopping_timestep_counts": [
+          4367,
+          3496,
+          3320,
+          2624,
+          1979,
+          1371,
+          982,
+          655,
+          381,
+          825
+        ],
+        "gamma": 100,
+        "v": 1
+      },
+      "matched_accuracy_fixed_threshold": {
+        "threshold": 0.9009177088737488,
+        "Stopping Accuracy": 0.91855,
+        "Mean Earliness": 0.508075,
+        "Mean CNN forward count": 5.0786,
+        "CNN cumulative MACs": 751917526.6304,
+        "Accuracy x (1-Earliness) harmonic mean": 0.6407170758077951
+      }
+    },
+    "CALIMERA": {
+      "criterion": "accuracy >= fixed_0.90 C accuracy 0.918; minimum earliness; ties broken by higher accuracy then lexicographic name",
+      "selected": {
+        "name": "CALIMERA alpha=0.3",
+        "Stopping Accuracy": 0.93645,
+        "Mean Earliness": 0.5645249999999999,
+        "Mean CNN forward count": 5.6434,
+        "CNN cumulative MACs": 835539591.5776,
+        "Accuracy x (1-Earliness) harmonic mean": 0.5944939610401444,
+        "stopping_timestep_counts": [
+          9,
+          1337,
+          2742,
+          3572,
+          2462,
+          2812,
+          2322,
+          1811,
+          1546,
+          1387
+        ],
+        "alpha": 0.3
+      },
+      "best_harmonic_mean": {
+        "name": "CALIMERA alpha=1",
+        "Stopping Accuracy": 0.87365,
+        "Mean Earliness": 0.404525,
+        "Mean CNN forward count": 4.04395,
+        "CNN cumulative MACs": 598731320.0128,
+        "Accuracy x (1-Earliness) harmonic mean": 0.7082266434101931,
+        "stopping_timestep_counts": [
+          749,
+          4303,
+          4370,
+          3742,
+          2507,
+          1627,
+          1163,
+          892,
+          572,
+          75
+        ],
+        "alpha": 1
+      },
+      "matched_accuracy_fixed_threshold": {
+        "threshold": 0.9581948518753052,
+        "Stopping Accuracy": 0.93645,
+        "Mean Earliness": 0.58548,
+        "Mean CNN forward count": 5.85225,
+        "CNN cumulative MACs": 866461100.5439999,
+        "Accuracy x (1-Earliness) harmonic mean": 0.574664506243662
+      }
+    },
+    "COMBINED": {
+      "criterion": "accuracy >= fixed_0.90 C accuracy 0.918; minimum earliness; ties broken by higher accuracy then lexicographic name",
+      "selected": {
+        "name": "COMBINED gamma=100, v=1, alpha=1",
+        "Stopping Accuracy": 0.9203,
+        "Mean Earliness": 0.61324,
+        "Mean CNN forward count": 6.12945,
+        "CNN cumulative MACs": 907502241.4848001,
+        "Accuracy x (1-Earliness) harmonic mean": 0.5446348721558306,
+        "stopping_timestep_counts": [
+          507,
+          2535,
+          2803,
+          2392,
+          1823,
+          1268,
+          898,
+          637,
+          381,
+          6756
+        ],
+        "gamma": 100,
+        "v": 1,
+        "alpha": 1,
+        "experimental_policy": true
+      },
+      "best_harmonic_mean": {
+        "name": "COMBINED gamma=100, v=1, alpha=1",
+        "Stopping Accuracy": 0.9203,
+        "Mean Earliness": 0.61324,
+        "Mean CNN forward count": 6.12945,
+        "CNN cumulative MACs": 907502241.4848001,
+        "Accuracy x (1-Earliness) harmonic mean": 0.5446348721558306,
+        "stopping_timestep_counts": [
+          507,
+          2535,
+          2803,
+          2392,
+          1823,
+          1268,
+          898,
+          637,
+          381,
+          6756
+        ],
+        "gamma": 100,
+        "v": 1,
+        "alpha": 1,
+        "experimental_policy": true
+      },
+      "matched_accuracy_fixed_threshold": {
+        "threshold": 0.9058934450149536,
+        "Stopping Accuracy": 0.9203,
+        "Mean Earliness": 0.51335,
+        "Mean CNN forward count": 5.13125,
+        "CNN cumulative MACs": 759712678.4,
+        "Accuracy x (1-Earliness) harmonic mean": 0.6366452183801841
+      }
+    }
+  },
+  "tie_breaking": "minimum earliness, then higher accuracy, then lexicographic candidate name",
+  "method_note": "TEASER+CALIMERA is an experimental same-timestep AND policy, not an official paper combination. C is used for tuning, not final generalization."
+}

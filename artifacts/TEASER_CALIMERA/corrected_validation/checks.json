@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "shared_policy_function": "combined_policy.py:combined_step",
+  "cache_simulator_and_final_sequential_evaluator_share_function": true,
+  "regression_first_TEASER_recommendation_cal_wait_then_same_time_stop": true,
+  "regression_counter_continues_during_CALIMERA_wait": true,
+  "regression_no_cross_time_latch": true,
+  "duplicate_prefix_does_not_update_counter": true,
+  "100_percent_forced_stop": true,
+  "stop_never_precedes_standalone_TEASER_for_same gamma/v": true,
+  "tests": {
+    "first_TEASER_recommendation_wait_then_stop": {
+      "steps": 3,
+      "expected_stop": 3
+    },
+    "duplicate_prefix": {
+      "expected_run_increment_on_duplicate": false
+    },
+    "all_conditions_fail_until_final": {
+      "expected_stop": 10
+    }
+  },
+  "existing_C_cache_reused": true,
+  "existing_SVM_and_KernelRidge_reused": true,
+  "retrained": false,
+  "cache_rebuilt": false,
+  "test_opened": false,
+  "historical_validation_selection_after_official_test_had_been_observed": true
+}

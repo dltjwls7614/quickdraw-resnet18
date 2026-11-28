@@ -1,0 +1,33 @@
+{
+  "warmup_sketches_per_policy": 5,
+  "warmup_wall_seconds_by_policy": {
+    "combined_corrected_g1_v3_a1": 0.13700711299952673,
+    "fixed_match_corrected_combined": 0.06149824499971146
+  },
+  "sampled_IDs_are_official_test": true,
+  "baseline_comparison": "smoke timing only; no metrics committed",
+  "estimates": {
+    "combined_corrected_g1_v3_a1": {
+      "samples": 32,
+      "wall_seconds": 0.7490379050004776,
+      "sketches_per_second": 42.721469482882306,
+      "estimated_full_policy_minutes": 19.50619544272077,
+      "independent_sequential": true,
+      "mean_latency_A_ms": 13.304833249804915,
+      "mean_latency_B_ms": 19.391000343318865,
+      "mean_forwards": 5.25
+    },
+    "fixed_match_corrected_combined": {
+      "samples": 32,
+      "wall_seconds": 0.4746349039996858,
+      "sketches_per_second": 67.42024181184362,
+      "estimated_full_policy_minutes": 12.36028395832515,
+      "independent_sequential": true,
+      "mean_latency_A_ms": 11.38282040611216,
+      "mean_latency_B_ms": 11.387689312414295,
+      "mean_forwards": 4.5
+    }
+  },
+  "settings_sha256": "8071d646186467c8e8998048bdeb71aa2f528d1c408ce67d2c8803443a71ac97",
+  "checkpoint_sha256": "8e005a8c7897067297f5b81e7b634ea73acb9288ced938e50b1345ef4a5ceb63"
+}

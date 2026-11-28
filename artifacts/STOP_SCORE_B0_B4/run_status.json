@@ -1,0 +1,39 @@
+{
+  "pipeline": "resnet18_B0_B4_to_freeze",
+  "overall_status": "complete",
+  "overall_started_epoch": 1795855320.3867812,
+  "active_seconds_total": 13185.493116617203,
+  "completed_stages": [
+    "extract_train",
+    "extract_valid",
+    "train_heads",
+    "screen",
+    "calibrate",
+    "freeze"
+  ],
+  "error": null,
+  "updated_utc": "2026-11-28T12:23:33.044152+00:00",
+  "stage": "freeze",
+  "stage_status": "complete",
+  "stage_started_utc": "2026-11-28T12:23:27.647449+00:00",
+  "stage_started_epoch": 1795868607.6473505,
+  "stage_elapsed_seconds": 5.006699323654175,
+  "active_seconds_before_stage": 13180.486417293549,
+  "log": "artifacts/STOP_SCORE_B0_B4/logs/freeze.log",
+  "stage_result": {
+    "settings": 13,
+    "settings_sha256": "b2bee8867b1adb995a11ab51eadcc064f8f4f34de494cfd880d948c49c2dbbfe"
+  },
+  "exit_code": 0,
+  "failure_history": [
+    {
+      "stage": "screen",
+      "error": "process exit code 1",
+      "log": "artifacts/STOP_SCORE_B0_B4/logs/screen.log",
+      "failed_utc": "2026-11-28T12:19:34.669139+00:00"
+    }
+  ],
+  "last_verified_stage": "freeze",
+  "overall_elapsed_seconds": 13185.493116617203,
+  "test_started": false
+}

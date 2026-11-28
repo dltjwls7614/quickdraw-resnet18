@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "keys": [
+    "B0",
+    "B1/seed0",
+    "B1/seed1",
+    "B1/seed2",
+    "B2/seed0",
+    "B2/seed1",
+    "B2/seed2",
+    "B3/seed0",
+    "B3/seed1",
+    "B3/seed2",
+    "B4/seed0",
+    "B4/seed1",
+    "B4/seed2"
+  ],
+  "config_digest": "86430585998f78faa87c84ebb3eba634b83e16ef580fe8b28d5812dd9ee02793"
+}

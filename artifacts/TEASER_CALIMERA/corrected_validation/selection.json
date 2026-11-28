@@ -1,0 +1,64 @@
+{
+  "validation_only": true,
+  "test_opened": false,
+  "selection_after_test_observed_code_correction": true,
+  "note": "This is a corrected C tuning result, not final generalization performance. Experimental same-timestep AND, not an official paper combination.",
+  "accuracy_target": {
+    "source": "existing fixed 0.90 C validation result",
+    "value": 0.918
+  },
+  "candidate_count": 90,
+  "eligible_count": 85,
+  "selection_rule": "eligible accuracy >= fixed-0.90 C accuracy; minimum earliness; ties by higher accuracy, then lexicographic setting name",
+  "primary_status": "selected",
+  "selected_primary": {
+    "name": "COMBINED gamma=1, v=3, alpha=1",
+    "gamma": "1",
+    "v": "3",
+    "alpha": "1",
+    "Stopping Accuracy": "0.91965",
+    "Mean Earliness": "0.563875",
+    "Mean CNN forward count": "5.63725",
+    "CNN cumulative MACs": "834629046.784",
+    "Accuracy x (1-Earliness) harmonic mean": "0.5916650716379931",
+    "stopping_timestep_counts": "[0, 0, 3433, 4151, 3442, 2722, 2063, 1495, 1011, 1683]",
+    "experimental_policy": "True"
+  },
+  "best_harmonic_mean_auxiliary_only": {
+    "name": "COMBINED gamma=1, v=1, alpha=1",
+    "gamma": "1",
+    "v": "1",
+    "alpha": "1",
+    "Stopping Accuracy": "0.8766",
+    "Mean Earliness": "0.41300499999999996",
+    "Mean CNN forward count": "4.12875",
+    "CNN cumulative MACs": "611286474.24",
+    "Accuracy x (1-Earliness) harmonic mean": "0.7031450872679943",
+    "stopping_timestep_counts": "[479, 4144, 4439, 3848, 2615, 1683, 1190, 919, 560, 123]",
+    "experimental_policy": "True"
+  },
+  "matched_accuracy_fixed_control_C_only": {
+    "threshold": 0.9028542041778564,
+    "Stopping Accuracy": 0.91965,
+    "Mean Earliness": 0.51017,
+    "CNN cumulative MACs": 755019301.1711999,
+    "tie_breaking": "minimum earliness; if tied, highest threshold",
+    "Mean CNN forward count": 5.09955,
+    "Accuracy x (1-Earliness) harmonic mean": 0.6392033366915458,
+    "stopping_timestep_counts": [
+      536,
+      2521,
+      3279,
+      3158,
+      2635,
+      2297,
+      1793,
+      1259,
+      813,
+      1709
+    ]
+  },
+  "matched_control_status": "selected",
+  "invalidated_previous_selection_preserved_at": "corrected_validation/invalidated_previous_selection.json",
+  "individual_TEASER_CALIMERA_selections_changed": false
+}

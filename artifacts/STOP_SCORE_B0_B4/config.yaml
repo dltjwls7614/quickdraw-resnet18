@@ -1,0 +1,10 @@
+# Canonical B0-B4 settings. The explicit-stage runner reads study_config.json.
+name: resnet18_64_seed0_epoch30_B0_B4
+checkpoint: runs/resnet18_64_seed0_30ep/last.pt
+fractions: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+classes: [cat, dog, rabbit, elephant, fish, car, bus, bicycle, airplane, train, chair, table, clock, cup, umbrella, tree, flower, mushroom, cloud, mountain]
+render: {size: 64, version: prefix_bbox_v1, normalization: "uint8 / 127.5 - 1"}
+partitions: vendor/quickdraw-early-classification-main/data_splits/validation_partitions.npz
+agc: {alpha: 0.03, delta: 0.01, grid_step: 0.001}
+heads: {hidden: 128, layers: 2, loss: BCE, epochs: 3, batch_size: 16384, lr: 0.001, weight_decay: 0.0001, eval_every: 200, seeds: [0, 1, 2]}
+bootstrap: {repeats: 2000, seed: 20261123}

@@ -1,0 +1,46 @@
+{
+  "run_identity": {
+    "settings_sha256": "8071d646186467c8e8998048bdeb71aa2f528d1c408ce67d2c8803443a71ac97",
+    "checkpoint_sha256": "8e005a8c7897067297f5b81e7b634ea73acb9288ced938e50b1345ef4a5ceb63",
+    "data_manifest_sha256": "bc63a591f422c458f318d45de247ee7ca5ff04bd0f5709b55796c49fdf121497",
+    "runner_sha256": "adc2cbefc25550676b55e3a8f983d73895c51172040ec2dabb3c47acf3f1a241",
+    "policies": [
+      {
+        "key": "combined_corrected_g1_v3_a1",
+        "kind": "combined",
+        "gamma": 1,
+        "v": 3,
+        "alpha": 1.0,
+        "source": "Corrected combined (experimental same-timestep AND)"
+      },
+      {
+        "key": "fixed_match_corrected_combined",
+        "kind": "fixed",
+        "threshold": 0.9028542041778564,
+        "source": "C-matched fixed for corrected combined"
+      }
+    ],
+    "shard_size": 250,
+    "execution_mode": "independent full sequential passes"
+  },
+  "reused_prior_test_folder": "${PROJECT_ROOT}/artifacts/TEASER_CALIMERA/official_test_2026-11-25_latency_corrected",
+  "reused_valid_policy_keys": [
+    "fixed_090",
+    "fixed_c_tuned",
+    "fixed_match_teaser",
+    "fixed_match_calimera",
+    "teaser_g100_v2",
+    "calimera_a0p3"
+  ],
+  "newly_evaluated_policy_keys": [
+    "combined_corrected_g1_v3_a1",
+    "fixed_match_corrected_combined"
+  ],
+  "invalidated_prior_keys": [
+    "combined_g100_v1_a1",
+    "fixed_match_combined"
+  ],
+  "no_training": true,
+  "cache_rebuilt": false,
+  "no_test_tuning": true
+}
